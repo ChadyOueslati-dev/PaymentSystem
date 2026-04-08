@@ -1,0 +1,112 @@
+=== Payment System Log — 2026-04-05 18:40:18 ===
+[CREDIT_CARD] ID=TXN-3E963DDA | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-D5BAC1EB | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-6A658A04 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-E49DBFDF | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-05 18:58:04 ===
+[CREDIT_CARD] ID=TXN-B26E310A | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-5BD875DD | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-E21F8614 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-5E82E372 | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-07 12:19:57 ===
+[CREDIT_CARD] ID=TXN-41357BEE | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-78C78B70 | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-67B7DB62 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-3837376F | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-07 12:34:19 ===
+[CREDIT_CARD] ID=TXN-8B0B7818 | Amount=EUR4000.00 | Card=**** **** **** 2345 | Holder=chady | Status=PENDING
+[CREDIT_CARD] ID=TXN-4513B174 | Amount=EUR200.00 | Card=**** **** **** 1532 | Holder=Khaled | Status=COMPLETED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:21:28 ===
+[CREDIT_CARD] ID=TXN-39154FD8 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-1265515A | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-66FA1564 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-4FE9D8C6 | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:22:52 ===
+[CREDIT_CARD] ID=TXN-531D7C3F | Amount=EUR1000.00 | Card=**** **** **** 1234 | Holder=chady | Status=PENDING
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:23:46 ===
+[CREDIT_CARD] ID=TXN-ECBBEA65 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-EE2083E5 | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-9AEEFD2F | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-D3BE1EA3 | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:28:50 ===
+[CREDIT_CARD] ID=TXN-C2E55282 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-6DD889F9 | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-47D2AA66 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-81143449 | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:36:45 ===
+[CREDIT_CARD] ID=TXN-5F401E4B | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-AF8353C4 | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-F0924EBF | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-9E3E6FFA | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:41:35 ===
+[CREDIT_CARD] ID=TXN-B8695877 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-07A69F17 | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-C9C1A92F | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-3CB03ACA | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:47:25 ===
+[CREDIT_CARD] ID=TXN-C752B179 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-62EAE6C9 | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-7627A3A7 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-36229EEE | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:50:57 ===
+[CREDIT_CARD] ID=TXN-F23476D9 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-D48EC278 | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-D97F506B | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-A90EFA8A | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 12:53:32 ===
+[BANK_TRANSFER] ID=TXN-9842B52D | Amount=EUR2999.00 | From=IB1239081723 | To=DE1231237123 | Ref=RICK | Status=COMPLETED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 13:33:16 ===
+[CREDIT_CARD] ID=TXN-F42D9281 | Amount=EUR200.00 | Card=**** **** **** 1345 | Holder=chady | Status=REFUNDED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 13:42:29 ===
+[CREDIT_CARD] ID=TXN-92DAB61C | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-09050C1C | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-BD341749 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-7426F0FC | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 13:46:40 ===
+[CREDIT_CARD] ID=TXN-4A215383 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-3FE420AD | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-1B27F5C0 | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-469E7742 | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 13:47:57 ===
+[CREDIT_CARD] ID=TXN-FC21B1D6 | Amount=EUR200.00 | Card=**** **** **** 1235 | Holder=chady | Status=COMPLETED
+=== End of log ===
+
+=== Payment System Log — 2026-04-08 13:48:24 ===
+[CREDIT_CARD] ID=TXN-2ED5FB05 | Amount=EUR150.00 | Card=**** **** **** 1234 | Holder=Alice Müller | Status=COMPLETED
+[PAYPAL] ID=TXN-A189FE3A | Amount=EUR75.50 | Email=bob@example.com | BuyerProtection=true | Status=REFUNDED
+[BANK_TRANSFER] ID=TXN-2B464F8D | Amount=EUR500.00 | From=DE89370400440532013000 | To=DE75512108001245126199 | Ref=Invoice #INV-2026-042 | Status=COMPLETED
+[CREDIT_CARD] ID=TXN-D9D56F3C | Amount=EUR-20.00 | Card=**** **** **** 5559 | Holder=Charlie Brown | Status=FAILED
+=== End of log ===
+
